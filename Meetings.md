@@ -4,4 +4,4 @@ Completed:
 
 
 Planned:
-* [Wednesday, 08OCT14](https://github.com/dfrister/Practicum2014/wiki/08OCT14Meet)
+* [Wednesday, 08OCT14 9:00am](https://github.com/dfrister/Practicum2014/wiki/08OCT14Meet)
