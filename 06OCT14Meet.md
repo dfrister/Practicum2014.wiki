@@ -1,5 +1,6 @@
 Meeting Information for 06OCT14:
 
+* Start Time: 3:55pm
 * Duration: 15 minutes.
 * Topic: Project Idea Generation
 * Participants: Brandon, Noah, Daniel, Rusty
