@@ -1,5 +1,5 @@
 Completed:
-Monday, 06OCT14 at 3:55pm
+Monday, 06OCT14 
 
 
 
