@@ -6,6 +6,4 @@
 
 [Capstone Website](http://web.cecs.pdx.edu/~faustm/capstone/)
 
-[Project Ideas](https://github.com/dfrister/Practicum2014/wiki/Project-Ideas)
-
 [Links](https://github.com/dfrister/Practicum2014/wiki/Links)
