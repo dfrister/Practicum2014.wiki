@@ -1,7 +1,7 @@
 Meeting Information for 08OCT14:
 
 * Start Time: 9:00am
-* Duration: TBD
+* End Time: 11:30am
 * Topic: Project Idea Pro/Con Discussion
 * Participants: All team members
 * Location: Circuit Lounge
@@ -23,4 +23,6 @@ Breathalyzer: LEDs light up based on blood alcohol level. Perhaps may be too tri
 
 dBmeter: stand alone unit that gets placed in home to detect when music/movie is too loud. LEDs light up depending on dB levels for acceptable, may cause long term damage to ears, or will cause damage.
 
+
+Idea Decided Upon: Motorcycle Proximity Detector
 
