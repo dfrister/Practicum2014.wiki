@@ -26,3 +26,10 @@ dBmeter: stand alone unit that gets placed in home to detect when music/movie is
 
 Idea Decided Upon: Motorcycle Proximity Detector
 
+
+
+TASKS TO BE COMPLETED:
+Decide on a group calendar
+Decision matrix
+Project Proposal
+Parts and feasiblilty
