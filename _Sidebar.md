@@ -7,3 +7,5 @@
 [Capstone Website](http://web.cecs.pdx.edu/~faustm/capstone/)
 
 [Links](https://github.com/dfrister/Practicum2014/wiki/Links)
+
+[Device Documentation](https://github.com/dfrister/Practicum2014/wiki/device_docs)
