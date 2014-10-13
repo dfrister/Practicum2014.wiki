@@ -1,4 +1,4 @@
-Meeting Information for 10OCT14:
+Meeting Information for 13OCT14:
 
 * Start Time: 10:00am
 * Duration: 1 hour, 30 minutes
