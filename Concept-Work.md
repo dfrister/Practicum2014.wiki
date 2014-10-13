@@ -10,7 +10,8 @@ Related Files:
 * [Project Proposal](https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Proposal.docx)
 
 Required Tasks:
-* Group Revision of Project Proposal
-* Subjective Guidelines for Decision Matrix
+* Task Complete
 
-Comments: None
+
+Comments: 
+* None
