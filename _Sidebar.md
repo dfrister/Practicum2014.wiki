@@ -2,10 +2,12 @@
 
 [Meetings](https://github.com/dfrister/Practicum2014/wiki/Meetings)
 
+[Device Documentation](https://github.com/dfrister/Practicum2014/wiki/device_docs)
+
 [Course Website (Login Required)](http://web.cecs.pdx.edu/~faustm/ece411/)
 
 [Capstone Website](http://web.cecs.pdx.edu/~faustm/capstone/)
 
-[Device Documentation](https://github.com/dfrister/Practicum2014/wiki/device_docs)
+[Assignment List](https://github.com/dfrister/Practicum2014/Assignment-List)
 
 [Links](https://github.com/dfrister/Practicum2014/wiki/Links)
