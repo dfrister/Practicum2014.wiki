@@ -8,6 +8,6 @@
 
 [Capstone Website](http://web.cecs.pdx.edu/~faustm/capstone/)
 
-[Assignment List](https://github.com/dfrister/Practicum2014/Assignment-List)
+[Assignment List](https://github.com/dfrister/Practicum2014/wiki/Assignment-List)
 
 [Links](https://github.com/dfrister/Practicum2014/wiki/Links)
