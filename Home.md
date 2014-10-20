@@ -2,7 +2,7 @@ Team T04
 
 Practicum 2014 Project: Vehicle Rear Proximity Sensor
 
-Current Task: [Requirements Specifications]
+Current Task: [Requirements Specification]
 (http://github.com/dfrister/Practicum2014/wiki/requirements-specification)
  & [Schematic]
 (http://github.com/dfrister/Practicum2014/wiki/schematic)
