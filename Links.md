@@ -8,5 +8,5 @@ Software Links:
 
 [Eagle CAD](http://www.cadsoftusa.com/download-eagle/?language=en)
 
-Atmega328 IDE
+[Arduino IDE](http://arduino.cc/en/Main/Software)
 
