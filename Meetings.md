@@ -5,7 +5,8 @@ Completed:
 * [Friday, 10OCT14, 9:00am](https://github.com/dfrister/Practicum2014/wiki/10OCT14Meet)
 * [Monday, 13OCT14, 10:00am](https://github.com/dfrister/Practicum2014/wiki/13OCT14Meet)
 * [Friday, 17OCT14, 3:00pm](https://github.com/dfrister/Practicum2014/wiki/17OCT14Meet)
+* [Monday, 20OCT14, 4:00pm](https://github.com/dfrister/Practicum2014/wiki/20OCT14Meet)
 
 Planned:
 
-* [Monday, 20OCT14, 4:00pm](https://github.com/dfrister/Practicum2014/wiki/20OCT14Meet)
+* [Friday, 24OCT14, 3:00pm](https://github.com/dfrister/Practicum2014/wiki/24OCT14Meet)
