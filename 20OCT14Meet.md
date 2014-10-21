@@ -8,4 +8,4 @@ Meeting Information for 20OCT14:
 * Notes: 
 
 Meeting Minutes from Branden
-[Schematic Sketches] (http://github.com/dfrister/practicum2014)
+[Schematic Sketches] (https://github.com/dfrister/Practicum2014/blob/master/Meeting%20Notes/20OCT2014Notes.pdf)
