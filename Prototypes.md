@@ -1,3 +1,3 @@
 [Breadboard Prototype:](https://github.com/dfrister/Practicum2014/tree/master/prototype)
 
-Placeholder for information about breadboard prototype
+![Built with Fritzing](https://raw.githubusercontent.com/dfrister/Practicum2014/master/prototype/UnoBuild_bb.png)
