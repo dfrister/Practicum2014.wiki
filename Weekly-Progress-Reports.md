@@ -5,4 +5,4 @@ Progress Report #1 (18OCT14-26OCT14):
 * [Daniel Frister](https://github.com/dfrister/Practicum2014/wiki/WPR_OCT25_DF)
 * [Rusty Wiseman](https://github.com/dfrister/Practicum2014/wiki/WPR_OCT25_RW)
 
-Progress Report #1 (27OCT14-02NOV14):
+Progress Report #2 (27OCT14-02NOV14):
