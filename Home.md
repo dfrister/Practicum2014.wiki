@@ -6,6 +6,11 @@ Project Overview: The team will create a device that will function as a collisio
 
 [Weekly Progress Reports](http://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports)
 
+**Homework Assignments**
+Project Ideas (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Ideas.docx?raw=true)
+Decision Matrix (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Decision%20Matrix.docx?raw=true)
+Project Proposal (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Proposal.docx?raw=true)
+
 Current Task: [Requirements Specification]
 (http://github.com/dfrister/Practicum2014/wiki/requirements-specification)
  & [Schematic]
