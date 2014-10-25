@@ -2,6 +2,8 @@
 
 [Meetings](https://github.com/dfrister/Practicum2014/wiki/Meetings)
 
+[Meetings](https://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports)
+
 [Prototypes](https://github.com/dfrister/Practicum2014/wiki/Prototypes)
 
 [Device Documentation](https://github.com/dfrister/Practicum2014/wiki/device_docs)
