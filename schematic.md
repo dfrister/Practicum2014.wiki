@@ -1,4 +1,4 @@
-Project Ideas and Proposal
+Schematic Design
 
 Due: October 27th, 2014
 
