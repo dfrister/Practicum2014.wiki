@@ -1,4 +1,4 @@
-Project Ideas and Proposal
+Project Specifications
 
 Due: October 27th, 2014
 
