@@ -16,6 +16,9 @@ Project Overview: The team will create a device that will function as a collisio
 
 [Project Proposal] (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Proposal.docx?raw=true)
 
+[Requirements Specification]
+(https://github.com/dfrister/Practicum2014/blob/master/Requirements%20Specification/Requirements%20Specs%20HW.pdf?raw=true)
+
 
 **Tasking**
 
