@@ -1,0 +1,3 @@
+This past week I spent most of my time outside of meetings working on better characterizing the sensors we'll be using. Aside from seeing what their maximum range is, I also took one out for a road test to see how the range will differ with all the ambient noises and moving around, as well as having the signal bounce off of a non-ideal surface (unlike a wall, where the results were much better).
+
+This next week I'll be starting work on the main board layout. Even though we don't have a final schematic, it should be fairly easy to make changes to the layout if it's laid out in anticipation of making changes.
