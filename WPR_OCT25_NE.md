@@ -1,1 +1,3 @@
-placeholder
+The past week I have mainly focused on writing the code to drive a 4:16 demultixpler in order to control the 9 LED's on the display board. The signals sent to the demultiplexer correspond to input distances from the ultrasonic sensors. Parallel to this I have built a prototype of our finished product. The only differences are that I used a 3:8 mux, 2 ultrasonic sensors, 6 LEDs and 6 BJTs (not FETs). I have also tried the prototype with a standalone ATmega328 without the Arduino and need to look into the internal/external clock a little more. I have also completed the schematic for the mainboard.
+
+Next week I plan to continue to work on the prototype that I have created in order to make sure that my code is working as it should. If I could interface with the display board prototype that Rusty and Dan are working on that would be great.
