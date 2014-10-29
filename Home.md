@@ -19,17 +19,16 @@ Project Overview: The team will create a device that will function as a collisio
 [Requirements Specification]
 (https://github.com/dfrister/Practicum2014/blob/master/Requirements%20Specification/Requirements%20Specs%20HW.pdf?raw=true)
 
+[Schematic Ver. 1.0]
+(https://github.com/dfrister/Practicum2014/tree/master/Schematic)
 
-**Tasking**
 
-Current Task: [Requirements Specification]
-(http://github.com/dfrister/Practicum2014/wiki/requirements-specification)
- & [Schematic]
-(http://github.com/dfrister/Practicum2014/wiki/schematic)
+**Current Task**
 
-Previous Tasks: [Project Proposal and Decision Matrix Assignment](https://github.com/dfrister/Practicum2014/wiki/Proposal-and-Decision-Matrix)
+Schematic and Prototype
 
-Team T04 Members: 
+
+**Team T04 Members:** 
 * Branden Driver
 * Noah Erickson
 * Daniel Frister
