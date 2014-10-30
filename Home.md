@@ -1,4 +1,5 @@
 **Team T04**
+![Logo](https://raw.githubusercontent.com/dfrister/Practicum2014/master/Wiki%20Images/logo.bmp)
 
 Practicum 2014 Project: Vehicle Rear Proximity Sensor
 
