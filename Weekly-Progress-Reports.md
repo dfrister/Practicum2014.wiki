@@ -14,7 +14,7 @@ Progress Report #2 (27OCT14-02NOV14):
 
 Progress Report #3 (03NOV14-09NOV14):
 
-* [Branden Driver](https://github.com/dfrister/Practicum2014/wiki/WPR_NOV09_BD)
-* [Noah Erickson](https://github.com/dfrister/Practicum2014/wiki/WPR_NOV09_NE)
-* [Daniel Frister](https://github.com/dfrister/Practicum2014/wiki/WPR_NOV09_DF)
-* [Rusty Wiseman](https://github.com/dfrister/Practicum2014/wiki/WPR_9NOV_RW)
+* [Branden Driver](https://github.com/dfrister/Practicum2014/wiki/WPR_09NOV_BD)
+* [Noah Erickson](https://github.com/dfrister/Practicum2014/wiki/WPR_09NOV_NE)
+* [Daniel Frister](https://github.com/dfrister/Practicum2014/wiki/WPR_09NOV_DF)
+* [Rusty Wiseman](https://github.com/dfrister/Practicum2014/wiki/WPR_09NOV_RW)
