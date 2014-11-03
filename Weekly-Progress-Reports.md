@@ -10,4 +10,4 @@ Progress Report #2 (27OCT14-02NOV14):
 * Branden Driver
 * Noah Erickson
 * [Daniel Frister](https://github.com/dfrister/Practicum2014/wiki/WPR_NOV02_DF)
-* Rusty Wiseman
+* [Rusty Wiseman](https://github.com/dfrister/Practicum2014/wiki/WPR_2NOV_RW)
