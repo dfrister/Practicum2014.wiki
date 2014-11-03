@@ -1,1 +1,3 @@
-placeholder
+This week I completed the revised schematic to include the SR latch setup, as well as added the custom library of parts for the display so that board layout could begin. The prototype for the display was breadboarded and functional using a four bit counter to check every possible input after troubleshooting the connection between the demux and SR latches. Connecting the device to the main board prototype is not functional quite yet, and me and Noah will need to follow up on this.
+
+Next week I need to troubleshoot the connections with the main board for the prototype with Noah and work out any last glitches before ordering the surface mount components for the boards themselves. I will also need to review the schematic to ensure that any changes made to the prototype for troubleshooting are reflected in the documentation.
