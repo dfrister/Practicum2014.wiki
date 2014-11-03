@@ -1,0 +1,3 @@
+This week I completed the preliminary board layouts for both the main board as well as the display board. After team meetings, it seems like some changes may need to occur. Most notable is adding resistors to each output line running from the mux to each of the SR latches. 
+
+Next week I will make necessary adjustments to both layouts once the prototype is completely functional and we have ordered all of our components (to make sure the packages that are ordered match those that are on the layouts).
