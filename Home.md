@@ -20,7 +20,7 @@ Project Overview: The team will create a device that will function as a collisio
 [Requirements Specification]
 (https://github.com/dfrister/Practicum2014/blob/master/Requirements%20Specification/Requirements%20Specs%20HW.pdf?raw=true)
 
-[Schematic Ver. 1.0]
+[Schematic and Board Layout]
 (https://github.com/dfrister/Practicum2014/tree/master/Schematic)
 
 
