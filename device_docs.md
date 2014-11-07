@@ -14,9 +14,12 @@ Mouser Links:
 Molex Connectors
 [8-Pin Molex]
 (http://www.mouser.com/ProductDetail/Molex/22-23-2081/?qs=yVuyZxZd%2FtxdkmLOg6c20A%3D%3D)
+
 [6-Pin Molex]
 (http://www.mouser.com/ProductDetail/Molex/22-23-2061/?qs=ILqg114nvd6YkpLBwrcQsQ%3D%3D)
+
 [2-Pin Molex]
 (http://www.mouser.com/ProductDetail/Molex/22-23-2021/?qs=ILqg114nvd4YKlRlbo3yMg%3D%3D)
+
 [6-Pin Serial Programmer]
 (http://www.mouser.com/ProductDetail/Molex/87898-0626/?qs=kNSQ05%252bLZoAD5aDCI9OXJQ%3d%3d)
