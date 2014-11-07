@@ -23,6 +23,8 @@ Project Overview: The team will create a device that will function as a collisio
 [Schematic and Board Layout]
 (https://github.com/dfrister/Practicum2014/tree/master/Schematic)
 
+[Gannt Chart]
+(https://github.com/dfrister/Practicum2014/blob/master/Gantt%20Chart/T04_Project_Plan.mpp)
 
 **Current Task**
 
