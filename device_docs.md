@@ -12,6 +12,7 @@ Datasheets:
 Mouser Links:
 
 Molex Connectors
+
 [8-Pin Molex]
 (http://www.mouser.com/ProductDetail/Molex/22-23-2081/?qs=yVuyZxZd%2FtxdkmLOg6c20A%3D%3D)
 
