@@ -28,7 +28,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 **Current Task**
 
-Schematic Revision, Board Layout, and Prototype
+Finalize board layout, project schedule, upload layout
 
 
 **Team T04 Members:** 
