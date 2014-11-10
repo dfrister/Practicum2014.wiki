@@ -1,6 +1,6 @@
 Component Pricing:
 
-[Mouse Prices](https://docs.google.com/a/pdx.edu/spreadsheets/d/1FjN5Ax4tl5aZ5QXo4TveqsclwS8cvicLiHtV17EEgAg/edit#gid=0)
+[Mouser Prices](https://docs.google.com/a/pdx.edu/spreadsheets/d/1FjN5Ax4tl5aZ5QXo4TveqsclwS8cvicLiHtV17EEgAg/edit#gid=0)
 
 
 Datasheets:
