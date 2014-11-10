@@ -3,4 +3,4 @@
 [Circuit Layout](https://github.com/dfrister/Practicum2014/blob/master/prototype/prototype_rev1/UnoBuild_bb.png)
 
 
-<iframe width="560" height="315" src="//www.youtube.com/embed/qSbNkYc7QfQ?list=UUsLge4osVNm6wvn4uOXwJNA" frameborder="0" allowfullscreen></iframe>
+[![Breadboard Prototype](https://www.youtube.com/watch?v=qSbNkYc7QfQ&index=1&list=UUsLge4osVNm6wvn4uOXwJNA/0.jpg)](https://www.youtube.com/watch?v=qSbNkYc7QfQ&index=1&list=UUsLge4osVNm6wvn4uOXwJNA)
