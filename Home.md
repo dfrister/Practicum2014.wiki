@@ -24,7 +24,7 @@ Project Overview: The team will create a device that will function as a collisio
 (https://github.com/dfrister/Practicum2014/tree/master/Schematic)
 
 [Project Schedule]
-(https://github.com/dfrister/Practicum2014/blob/master/Gantt%20Chart/T04_Project_Plan.mpp)
+(https://github.com/dfrister/Practicum2014/raw/master/Gantt%20Chart/T04_Project_Plan.mpp)
 
 **Current Task**
 
