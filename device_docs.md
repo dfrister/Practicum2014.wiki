@@ -1,6 +1,6 @@
 Component Pricing:
 
-[Digi-Key Prices](https://docs.google.com/spreadsheets/d/1FjN5Ax4tl5aZ5QXo4TveqsclwS8cvicLiHtV17EEgAg/edit#gid=0)
+[Digi-Key Prices](https://docs.google.com/a/pdx.edu/spreadsheets/d/1FjN5Ax4tl5aZ5QXo4TveqsclwS8cvicLiHtV17EEgAg/edit#gid=0)
 
 
 Datasheets:
