@@ -1,0 +1,3 @@
+I completed part of the UML homework assignment. I modeled the mainboard system in the interactive UML view. I also put an order in with Mouser for the Molex connectors that we will need to create connecting cables between our boards. I went to the EPL and was trained on using the laser cutter, reflow oven and the soldering station. I reflowed one side of our display board and hand soldered the rest of the components, minus the LEDs. I also soldered some components to the mainboard.
+
+Next week I will be working on a prototype setup for the sensor board out of some perfboard from Radioshack. If it works well I believe it can be used in our final design.
