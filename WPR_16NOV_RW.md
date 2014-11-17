@@ -1,0 +1,3 @@
+This week I wrote the system Level 0 and system Level 1 block diagrams and compiled them with the UML views for turn in Monday.  I also trained on the laser cutter, reflow oven, and soldering station in the EPL.  I reflowed SMT components on my display board and hand-soldered the other side, completing this board.
+
+Next week I will cut and build enclosures, populate my mainboard pcb, build interconnect cables, mount pcbs in enclosures and prepare for testing.  I will also collaborate with team members to come up with a test plan for our finalized project.  
