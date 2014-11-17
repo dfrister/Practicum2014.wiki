@@ -26,9 +26,12 @@ Project Overview: The team will create a device that will function as a collisio
 [Project Schedule]
 (https://github.com/dfrister/Practicum2014/raw/master/Gantt%20Chart/T04_Project_Plan.mpp)
 
+[System Design and Modeling]
+(https://github.com/dfrister/Practicum2014/blob/master/UML/System%20Design%20and%20Modeling.pdf?raw=true)
+
 **Current Task**
 
-Finalize board layout, project schedule, upload layout
+Stuff completed pcbs, design and build enclosures
 
 
 **Team T04 Members:** 
