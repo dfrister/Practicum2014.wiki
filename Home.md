@@ -31,6 +31,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 [Test Plan]
 (https://github.com/dfrister/Practicum2014/raw/master/Test%20Plan/Complete%20Test%20Plan.pdf)
+
 **Current Task**
 
 Stuff completed pcbs, design and build enclosures
