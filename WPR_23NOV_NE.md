@@ -1,0 +1,3 @@
+This week the Molex connectors for the interconnecting cables arrived. I stored them with the rest of our components. I finished soldering components onto the mainboard and successfully uploaded multiples programs to it. I tried interfacing it with Dan's completely populated display board and had a few unexpected results. I created a sensor board with a small piece of perfboard and still have a few connections to make on it. I also helped Rusty with the test plan homework and developed a test case for the mainboard.
+
+Next week I plan to solder the remaining portion of the sensor board, get the mainboard and display board to play nice and solder the LEDs to the display board once enclosures are figured out.
