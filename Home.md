@@ -29,6 +29,8 @@ Project Overview: The team will create a device that will function as a collisio
 [System Design and Modeling]
 (https://github.com/dfrister/Practicum2014/blob/master/UML/System%20Design%20and%20Modeling.pdf?raw=true)
 
+[Test Plan]
+(https://github.com/dfrister/Practicum2014/raw/master/Test%20Plan/Complete%20Test%20Plan.pdf)
 **Current Task**
 
 Stuff completed pcbs, design and build enclosures
