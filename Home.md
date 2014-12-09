@@ -5,6 +5,8 @@ Practicum 2014 Project: Vehicle Rear Proximity Sensor
 
 Project Overview: The team will create a device that will function as a collision mitigation system. It will use sensors to detect objects in a motorcyclist's/bicyclist's blind spots and alert the rider.
 
+[Presentation](https://github.com/dfrister/Practicum2014/blob/master/Presentation/T04_Presentation.pptx)
+
 [Weekly Progress Reports](http://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports)
 
 
