@@ -34,7 +34,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 **Current Task**
 
-Finish construction of prototypes, test functionality, write presentation.
+Complete construction of boards. Test Boards. Finish Enclosures.
 
 
 **Team T04 Members:** 
