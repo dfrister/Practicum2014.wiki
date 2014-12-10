@@ -36,8 +36,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 **Current Task**
 
-Complete construction of boards. Test Boards. Finish Enclosures.
-
+Present project on Friday at 12:00 PM in FAB 155.
 
 **Team T04 Members:** 
 * Branden Driver
