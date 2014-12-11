@@ -15,23 +15,23 @@ Project Overview: The team will create a device that will function as a collisio
 
 [    Project Ideas](https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Ideas.docx?raw=true)
 
-[    Decision Matrix](https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Decision%20Matrix.docx?raw=true)
+[Decision Matrix](https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Decision%20Matrix.docx?raw=true)
 
-[    Project Proposal] (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Proposal.docx?raw=true)
+[Project Proposal] (https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Proposal.docx?raw=true)
 
-[    Requirements Specification]
+[Requirements Specification]
 (https://github.com/dfrister/Practicum2014/blob/master/Requirements%20Specification/Requirements%20Specs%20HW.pdf?raw=true)
 
-[    Schematic and Board Layout]
+[Schematic and Board Layout]
 (https://github.com/dfrister/Practicum2014/tree/master/Schematic%20and%20Layout)
 
-[    Project Schedule]
+[Project Schedule]
 (https://github.com/dfrister/Practicum2014/raw/master/Gantt%20Chart/T04_Project_Plan.mpp)
 
-[    System Design and Modeling]
+[System Design and Modeling]
 (https://github.com/dfrister/Practicum2014/blob/master/UML/System%20Design%20and%20Modeling.pdf?raw=true)
 
-[    Test Plan]
+[Test Plan]
 (https://github.com/dfrister/Practicum2014/raw/master/Test%20Plan/Complete%20Test%20Plan.pdf)
 
 **Current Task**
