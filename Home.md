@@ -11,7 +11,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 
 
-**Homework Assignments**
+[Homework Assignments](https://github.com/dfrister/Practicum2014/wiki/Assignment-List)
 
 [Project Ideas](https://github.com/dfrister/Practicum2014/blob/master/Project%20Ideas%20and%20Proposal/Project%20Ideas.docx?raw=true)
 
