@@ -1,0 +1,3 @@
+This weekend I bootloaded an Atmega328-PU chip successfully and was able to upload code to it. Rusty, Dan and I also worked out some last minute optimization to the code in order to get rid of some LED flickering that was occurring in our system. I made cables for connecting the three boards together. I used the laser cutter to cut some enclosures for Branden and I that Rusty had designed in Inkscape. I then glued the enclosures together.
+
+Next week I plan on helping the group put together a presentation and updating the wiki.
