@@ -15,6 +15,7 @@ Branden Driver
 * [23NOV14](https://github.com/dfrister/Practicum2014/wiki/WPR_23NOV_BD)
 * [30NOV14](https://github.com/dfrister/Practicum2014/wiki/WPR_30NOV_BD)
 * [07DEC14](https://github.com/dfrister/Practicum2014/wiki/WPR_07DEC_BD)
+
 Rusty Wiseman
 * [26OCT14](https://github.com/dfrister/Practicum2014/wiki/WPR_26OCT_RW)
 * [02NOV14](https://github.com/dfrister/Practicum2014/wiki/WPR_02NOV_RW)
