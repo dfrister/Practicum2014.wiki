@@ -1,3 +1,9 @@
+Class Links:
+
+[Course Website (Login Required)](http://web.cecs.pdx.edu/~faustm/ece411/)
+
+[Capstone Website](http://web.cecs.pdx.edu/~faustm/capstone/)
+
 Software Links:
 
 [TortoiseGit](https://code.google.com/p/tortoisegit/)
