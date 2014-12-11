@@ -2,7 +2,7 @@
 
 [Meetings](https://github.com/dfrister/Practicum2014/wiki/Meetings)
 
-[Weekly Progress Reports](https://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports)
+[Weekly Progress Reports](https://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports-by-week)
 
 [Prototypes](https://github.com/dfrister/Practicum2014/wiki/Prototypes)
 
