@@ -1,0 +1,3 @@
+This week I completed one of the UML views (state diagram) for the upcoming homework. I also designed and drew up some plans to be considered for the display enclosure. A rudimentary set of these plans is ready to be printed on acrylic and assembled. I also visited the EPL and became more familiar with the tools there, although I was unable to get properly trained on any of the equipment when I visited. 
+
+Next week I plan on finalizing the enclosure for the display and have a working model. I will also mount all the components onto my PCBs and prepare them for testing.
