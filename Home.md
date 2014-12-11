@@ -7,7 +7,7 @@ Project Overview: The team will create a device that will function as a collisio
 
 [Presentation](https://github.com/dfrister/Practicum2014/blob/master/Presentation/T04_Presentation.pptx)
 
-[Weekly Progress Reports](http://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports)
+[Weekly Progress Reports](https://github.com/dfrister/Practicum2014/wiki/weekly-progress-reports-by-week)
 
 
 
