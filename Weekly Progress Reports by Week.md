@@ -1,3 +1,5 @@
+[Click to view weekly progress reports by person](https://github.com/dfrister/Practicum2014/wiki/Weekly-Progress-Reports-by-person)
+
 Progress Report #1 (18OCT14-26OCT14):
 
 * [Branden Driver](https://github.com/dfrister/Practicum2014/wiki/WPR_26OCT_BD)
