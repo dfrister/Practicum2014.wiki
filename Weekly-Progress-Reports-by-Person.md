@@ -1,3 +1,5 @@
+[Weekly Progress Reports by week](https://github.com/dfrister/Practicum2014/wiki/Weekly-Progress-Reports-by-Week)
+
 Daniel Frister
 * [26OCT14](https://github.com/dfrister/Practicum2014/wiki/WPR_26OCT_DF)
 * [02NOV14](https://github.com/dfrister/Practicum2014/wiki/WPR_02NOV_DF)
