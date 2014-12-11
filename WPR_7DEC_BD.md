@@ -1,3 +1,3 @@
-This week I finalized the display enclosure design, although some alterations may need to be made due to the laser printer's abilities. I also wrote a test case as part of the group assignment.
+This week I worked on populating my board. We also discussed briefly the presentation and how we plan on approaching that. I also put together a rough draft of a presentation outline but was unable to push it to the repo because of computer issues. 
 
-Next week I plan on helping with the testing of the system as well as building all the display enclosures. I will also populate my own boards.
+This week I hope to assist in the long range testing. I will also work together with the group to complete the presentation. Then, we will present our project.
