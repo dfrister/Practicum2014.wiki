@@ -2,6 +2,6 @@
 * [Requirements Specification 27OCT14](https://github.com/dfrister/Practicum2014/wiki/Requirements-Specification)
 * [Schematic 27OCT14](https://github.com/dfrister/Practicum2014/wiki/schematic)
 * [Project Schedule 10NOV14](https://github.com/dfrister/Practicum2014/raw/master/Gantt%20Chart/T04_Project_Plan.mpp)
-* [Layout 05NOV14](https://github.com/dfrister/Practicum2014/wiki/schematic)
+* [Layout 05NOV14](https://github.com/dfrister/Practicum2014/wiki/layout)
 * [System Design and Modeling 17NOV14](https://github.com/dfrister/Practicum2014/blob/master/UML/System%20Design%20and%20Modeling.pdf?raw=true)
 * [Test Plan 24NOV14](https://github.com/dfrister/Practicum2014/raw/master/Test%20Plan/Complete%20Test%20Plan.pdf)
