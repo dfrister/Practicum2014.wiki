@@ -7,7 +7,7 @@ Related Meetings:
 * [20OCT14](https://github.com/dfrister/Practicum2014/wiki/20OCT14Meet)
 
 Related Files:
-* [Schematic](https://github.com/dfrister/Practicum2014/blob/master/Schematic/proximity_sensor.pro)
+* [Schematic](https://github.com/dfrister/Practicum2014/tree/master/Schematic%20and%20Layout)
 
 Required Tasks:
 * Add components and connections upon design
