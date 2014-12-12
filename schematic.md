@@ -1,4 +1,4 @@
-Schematic Design
+Layout Design
 
 Due: October 27th, 2014
 
