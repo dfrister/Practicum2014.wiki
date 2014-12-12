@@ -1,0 +1,17 @@
+Layout Design
+
+Due: October 27th, 2014
+
+Related Meetings:
+* [17OCT14](https://github.com/dfrister/Practicum2014/wiki/17OCT14Meet)
+* [20OCT14](https://github.com/dfrister/Practicum2014/wiki/20OCT14Meet)
+
+Related Files:
+* [Schematic](https://github.com/dfrister/Practicum2014/tree/master/Schematic%20and%20Layout)
+
+Required Tasks:
+* Add components and connections upon design
+
+
+Comments: 
+* None
